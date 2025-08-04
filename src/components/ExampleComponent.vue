@@ -26,7 +26,6 @@ interface Props {
 const props = withDefaults(defineProps<Props>(), {
   todos: () => []
 });
-
 const clickCount = ref(0);
 function increment() {
   clickCount.value += 1;
